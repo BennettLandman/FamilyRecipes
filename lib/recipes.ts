@@ -4650,6 +4650,261 @@ export const recipes: Recipe[] = [
       text: 'We started with the well-used cookbook recipe and doubled the batch to make two pies, whipping the meringue until the peaks stood up on their own.',
     },
   },
+  {
+    slug: 'mediterranean-leg-of-lamb-stew',
+    title: 'Mediterranean Leg of Lamb Stew',
+    description:
+      'Browned lamb, russet potatoes, and shallots slow-cooked in red wine with smoked paprika and oregano, then finished with tomato sauce.',
+    author: 'Bennett',
+    yield: 'About 6–8 servings',
+    yieldRange: [6, 8],
+    yieldUnit: 'serving',
+    yieldPluralUnit: 'servings',
+    added: 'December 2, 2026',
+    updated: 'December 2, 2026',
+    section: 'Dinner',
+    meals: ['Dinner'],
+    commonIngredients: [
+      'Lamb',
+      'Shallots',
+      'Onion',
+      'Russet potatoes',
+      'Red wine',
+      'Smoked paprika',
+      'Oregano',
+      'Tomato sauce',
+    ],
+    badges: ['Slow cooker'],
+    heroImage: '/photos/mediterranean-leg-of-lamb-stew-finished.webp',
+    heroAlt:
+      'Lamb and potato stew on a plate with pasta, Parmesan, and steamed broccoli',
+    photos: [
+      {
+        src: '/photos/mediterranean-leg-of-lamb-stew-slow-cooker.webp',
+        alt: 'Chunks of lamb and russet potato in tomato sauce in the slow cooker',
+        caption:
+          'The finished stew, with tender lamb and potatoes in the tomato sauce.',
+      },
+    ],
+    catImage: '/cats/mediterranean-leg-of-lamb-stew-red-chalk-cat.webp',
+    catAlt:
+      'A red-chalk drawing of a tabby peeking over the counter beside a slow cooker',
+    ingredients: [
+      { amount: 0.5, item: 'boneless leg of lamb, excess fat trimmed' },
+      {
+        amount: 7,
+        item: 'medium to large shallots, peeled and halved',
+        approximate: true,
+      },
+      {
+        amount: 1,
+        unit: 'medium yellow onion',
+        pluralUnit: 'medium yellow onions',
+        item: '(chopped)',
+      },
+      {
+        amount: 1.5,
+        unit: 'cup',
+        pluralUnit: 'cups',
+        item: 'red wine',
+        approximate: true,
+      },
+      {
+        amount: 5,
+        item: 'medium to large Idaho russet potatoes, peeled and cut into chunks',
+      },
+      { item: 'Kosher salt and black pepper, to taste' },
+      {
+        amount: 2,
+        unit: 'teaspoon',
+        pluralUnit: 'teaspoons',
+        item: 'smoked paprika',
+        approximate: true,
+      },
+      {
+        amount: 1,
+        unit: 'tablespoon',
+        pluralUnit: 'tablespoons',
+        item: 'oregano',
+        approximate: true,
+      },
+      {
+        amount: 1,
+        unit: 'tablespoon',
+        pluralUnit: 'tablespoons',
+        item: 'lemon juice',
+        approximate: true,
+      },
+      {
+        amount: 0.5,
+        unit: 'jar',
+        pluralUnit: 'jars',
+        item: 'of Rao’s tomato sauce',
+      },
+      {
+        item: 'Cooked pasta, grated Parmesan, and steamed broccoli, for serving',
+      },
+    ],
+    steps: [
+      {
+        title: 'Brown the lamb',
+        text: 'Trim the excess fat and cut the lamb into rough chunks. Brown in a large pan, seasoning with kosher salt and black pepper as it cooks. Allow 3–4 minutes per side, about 10 minutes total, until well browned.',
+      },
+      {
+        title: 'Layer the shallots and potatoes',
+        text: 'While the lamb browns, set the slow cooker to low. Add the peeled, halved shallots, chopped onion, and red wine. Layer the peeled potato chunks on top and sprinkle them lightly with kosher salt.',
+      },
+      {
+        title: 'Season the lamb and cook on low',
+        text: 'Toss the browned lamb with the smoked paprika and oregano until evenly coated. Layer it over the potatoes and pour the lemon juice over the lamb. Cover and cook on low all day, until the lamb and potatoes are tender. Check the liquid level during cooking so the stew does not dry out.',
+      },
+      {
+        title: 'Finish with tomato sauce',
+        text: 'Stir in the Rao’s tomato sauce near the end and let it warm through. The sauce should coat the lamb and potatoes and give the pot a stew-like consistency.',
+      },
+    ],
+    familyNote: {
+      title: 'At the table',
+      text: 'We served the stew with pasta, grated Parmesan, and steamed broccoli.',
+    },
+  },
+  {
+    slug: 'lamb-ragu',
+    title: 'Lamb Ragù',
+    description:
+      'Coarsely ground leg of lamb simmered with tomatoes, white wine, and chicken stock, finished with orange zest and served over homemade linguine.',
+    author: 'Bennett',
+    yield: 'About 8–10 servings',
+    yieldRange: [8, 10],
+    yieldUnit: 'serving',
+    yieldPluralUnit: 'servings',
+    added: 'December 2, 2026',
+    updated: 'December 2, 2026',
+    section: 'Dinner',
+    meals: ['Dinner'],
+    commonIngredients: [
+      'Lamb',
+      'Onion',
+      'Celery',
+      'Parsley',
+      'Tomatoes',
+      'White wine',
+      'Chicken stock',
+      'Orange zest',
+      'Linguine',
+      'Parmesan',
+    ],
+    badges: [],
+    heroImage: '/photos/lamb-ragu-finished.webp',
+    heroAlt:
+      'Homemade linguine topped with lamb ragù and freshly grated Parmesan',
+    photos: [
+      {
+        src: '/photos/lamb-ragu-grinder.webp',
+        alt: 'Coarsely ground lamb coming through a stand mixer’s metal grinder plate',
+        caption:
+          'Use the coarsest grinder plate to give the sauce some texture.',
+      },
+      {
+        src: '/photos/lamb-ragu-simmering.webp',
+        alt: 'Ground lamb, diced tomatoes, and chopped greens simmering in a blue Dutch oven',
+        caption: 'Celery and parsley go in with the tomatoes after the wine.',
+      },
+      {
+        src: '/photos/lamb-ragu-reduced.webp',
+        alt: 'Thick, reduced lamb ragù with a ladle in the pot',
+        caption:
+          'Simmer until the liquid reduces by about half and the sauce holds together on a spoon.',
+      },
+    ],
+    catImage: '/cats/lamb-ragu-ceramic-tile-cat.webp',
+    catAlt:
+      'A cobalt-blue ceramic-style cat looking at a curl of orange peel and a sprig of parsley',
+    ingredients: [
+      {
+        amount: 2.5,
+        unit: 'pound',
+        pluralUnit: 'pounds',
+        item: 'boneless leg of lamb, coarsely ground',
+        approximate: true,
+      },
+      { amount: 2, item: 'medium onions, finely chopped' },
+      {
+        amount: 1,
+        unit: 'teaspoon',
+        pluralUnit: 'teaspoons',
+        item: 'salt, plus more to taste',
+        approximate: true,
+      },
+      { amount: 1, unit: 'cup', pluralUnit: 'cups', item: 'dry white wine' },
+      {
+        amount: 2,
+        unit: 'cup',
+        pluralUnit: 'cups',
+        item: 'finely chopped celery and winter parsley, combined',
+        approximate: true,
+      },
+      {
+        amount: 1,
+        unit: '6-ounce can',
+        pluralUnit: '6-ounce cans',
+        item: 'of tomato paste',
+      },
+      {
+        amount: 2,
+        unit: '14½-ounce can',
+        pluralUnit: '14½-ounce cans',
+        item: 'of diced tomatoes',
+      },
+      {
+        amount: 1,
+        unit: 'tablespoon',
+        pluralUnit: 'tablespoons',
+        item: 'coarsely ground black pepper',
+        approximate: true,
+      },
+      {
+        amount: 2.5,
+        unit: 'cup',
+        pluralUnit: 'cups',
+        item: 'chicken stock, preferably homemade',
+        approximate: true,
+      },
+      {
+        range: [1, 1.5],
+        unit: 'tablespoon',
+        pluralUnit: 'tablespoons',
+        item: 'orange zest',
+      },
+      { item: 'Homemade linguine and freshly grated Parmesan, for serving' },
+    ],
+    steps: [
+      {
+        title: 'Grind the lamb and chop the onions',
+        text: 'Run the lamb through the KitchenAid meat grinder fitted with its coarsest plate. Chop the onions fairly small and mix them with the ground lamb.',
+      },
+      {
+        title: 'Brown the lamb and onions',
+        text: 'Brown the lamb and onions together in a large pot with the initial salt. If too much liquid collects and the meat starts steaming, spoon off the excess so the lamb can brown.',
+      },
+      {
+        title: 'Deglaze with white wine',
+        text: 'Pour the dry white wine into the pot and scrape up the browned bits. Stir in the finely chopped celery and parsley, then add the tomato paste, diced tomatoes, black pepper, and chicken stock. Season with salt to taste.',
+      },
+      {
+        title: 'Reduce and finish with orange zest',
+        text: 'Simmer uncovered for about 45 minutes, until the liquid has reduced by about half. Stir in the orange zest near the end. Serve over homemade linguine with freshly grated Parmesan.',
+      },
+    ],
+    houseNote: {
+      title: 'Use regular celery next time',
+      text: 'Cutting celery was a little bitter in this batch. Finely chopped regular celery is the better choice alongside the winter parsley.',
+    },
+    familyNote: {
+      title: 'From the stove',
+      text: 'We used a Costco leg of lamb and added the liquid spooned off during browning to the chicken stock already simmering on the stove. Some of that stock went right back into the ragù.',
+    },
+  },
 ];
 
 export const dadsFrenchToast = recipes[0];
@@ -4750,3 +5005,9 @@ export const charlottesThanksgivingPumpkinPie = recipes.find(
 export const greatGrandmaEdnasLemonMeringuePie = recipes.find(
   (recipe) => recipe.slug === 'great-grandma-ednas-lemon-meringue-pie',
 )!;
+
+export const mediterraneanLegOfLambStew = recipes.find(
+  (recipe) => recipe.slug === 'mediterranean-leg-of-lamb-stew',
+)!;
+
+export const lambRagu = recipes.find((recipe) => recipe.slug === 'lamb-ragu')!;
