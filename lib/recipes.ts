@@ -4905,6 +4905,177 @@ export const recipes: Recipe[] = [
       text: 'We used a Costco leg of lamb and added the liquid spooned off during browning to the chicken stock already simmering on the stove. Some of that stock went right back into the ragù.',
     },
   },
+  {
+    slug: 'hot-pot-at-home',
+    title: 'Hot Pot at Home',
+    description:
+      'Thinly sliced beef, shrimp, and mushrooms in a tomato hot pot broth with napa cabbage and rice on the side.',
+    author: 'Dad',
+    yield: 'About 5–6 servings',
+    yieldRange: [5, 6],
+    yieldUnit: 'serving',
+    yieldPluralUnit: 'servings',
+    added: 'December 6, 2026',
+    updated: 'December 6, 2026',
+    section: 'Dinner',
+    meals: ['Dinner'],
+    commonIngredients: [
+      'Beef',
+      'Shrimp',
+      'Mushrooms',
+      'Green onions',
+      'Napa cabbage',
+      'Chicken stock',
+      'Hot pot soup base',
+      'Rice',
+    ],
+    badges: ['Dad’s recipe'],
+    heroImage: '/photos/hot-pot-at-home-finished.webp',
+    heroAlt: 'A bowl of tomato hot pot with beef, shrimp, mushrooms, and greens beside a bowl of white rice',
+    photos: [
+      {
+        src: '/photos/hot-pot-at-home-mushrooms.webp',
+        alt: 'Roughly chopped baby bella mushrooms in a blue Dutch oven',
+        caption: 'Start with the baby bellas and a splash of soy sauce.',
+      },
+      {
+        src: '/photos/hot-pot-at-home-green-onions.webp',
+        alt: 'One-inch pieces of green onion stirred into the steaming mushrooms',
+        caption: 'Stir in the green onions once the mushrooms have released some moisture.',
+      },
+      {
+        src: '/photos/hot-pot-at-home-soup-base.webp',
+        alt: 'Haidilao tomato hot pot soup base packet',
+        caption: 'Dad stirred Haidilao tomato hot pot soup base into homemade chicken stock.',
+      },
+      {
+        src: '/photos/hot-pot-at-home-shrimp.webp',
+        alt: 'Kirkland Signature bag of raw, peeled, deveined, tail-off shrimp',
+        caption: 'The frozen shrimp used here were 31–40 per pound, with the tails removed.',
+      },
+      {
+        src: '/photos/hot-pot-at-home-beef.webp',
+        alt: 'A tray of very thinly sliced beef for shabu-shabu',
+        caption: 'Costco’s unseasoned shabu-shabu beef is sliced thin enough to cook quickly in the broth.',
+      },
+    ],
+    catImage: '/cats/hot-pot-at-home-linocut-cat.webp',
+    catAlt: 'A linocut-style cat watching steam curl above a red ceramic hot pot',
+    ingredients: [
+      { item: 'Baby bella mushrooms, roughly chopped' },
+      { item: 'Soy sauce, a splash for the mushrooms and more to taste' },
+      {
+        amount: 2,
+        unit: 'large handful',
+        pluralUnit: 'large handfuls',
+        item: 'of green onions, roots and tips trimmed and cut into 1-inch pieces',
+        approximate: true,
+      },
+      { item: 'Homemade chicken stock, using the soup base packet’s suggested liquid amount' },
+      { amount: 1, unit: 'packet', pluralUnit: 'packets', item: 'of hot pot soup base, such as Haidilao tomato' },
+      {
+        amount: 1,
+        unit: 'pound',
+        pluralUnit: 'pounds',
+        item: 'of frozen raw shrimp, peeled and deveined with tails removed',
+        approximate: true,
+      },
+      {
+        amount: 1.5,
+        unit: 'pound',
+        pluralUnit: 'pounds',
+        item: 'of unseasoned, very thinly sliced beef, such as Costco’s shabu-shabu beef',
+        approximate: true,
+      },
+      { amount: 1, unit: 'handful', pluralUnit: 'handfuls', item: 'of chopped napa cabbage' },
+      { item: 'Cooked rice, for serving' },
+      { item: 'Hot sauce, extra soy sauce, or salt, to taste at the table' },
+    ],
+    steps: [
+      {
+        title: 'Sweat the mushrooms',
+        text: 'Cook the baby bellas in a large pot over medium heat with a splash of soy sauce until they release some moisture. Stir in the green onions.',
+      },
+      {
+        title: 'Make the broth',
+        text: 'Pour in the homemade chicken stock, stir in the hot pot soup base, and bring the broth to a simmer.',
+      },
+      {
+        title: 'Simmer the shrimp and beef',
+        text: 'Add the shrimp straight from the freezer, then add the beef, separating the thin slices as they go in. Bring the broth back to a simmer and cook until the beef is cooked through and the shrimp are opaque throughout.',
+      },
+      {
+        title: 'Add the napa and serve',
+        text: 'Stir in the chopped napa cabbage at the end and let it wilt briefly. Taste the broth and adjust with soy sauce. Serve with rice on the side and let everyone season their own bowl with hot sauce, soy sauce, or salt.',
+      },
+    ],
+    houseNote: {
+      title: 'Tomato for the table',
+      text: 'Dad likes the spicy soup bases, but tomato works for the whole table. He adds hot sauce to his own bowl. He likes to sweat the baby bellas first. Other mushrooms can go straight into the broth.',
+    },
+    familyNote: {
+      title: 'Cook it at the table',
+      text: 'Keep the broth simmering in a tabletop hot pot or an open Instant Pot on Sauté. Everyone can add their own ingredients in small batches and let them cook through before serving. Use separate utensils for handling raw ingredients and serving cooked food. Try extra mushrooms, any greens you like, or a mix of seafood.',
+    },
+  },
+  {
+    slug: 'mini-broccoli-cheddar-quiches',
+    title: 'Mini Broccoli Cheddar Quiches',
+    description: 'Six crustless quiches baked in buttered ramekins, with softened onions and broccoli between two layers of sharp cheddar.',
+    author: 'Dad',
+    yield: '6 mini quiches',
+    yieldRange: [6, 6],
+    yieldUnit: 'mini quiche',
+    yieldPluralUnit: 'mini quiches',
+    added: 'December 13, 2026',
+    updated: 'December 13, 2026',
+    section: 'Breakfast',
+    meals: ['Breakfast', 'Brunch'],
+    commonIngredients: ['Eggs', 'Milk', 'Broccoli', 'Onion', 'Cheddar cheese', 'Tomatoes'],
+    badges: ['Dad’s recipe', 'Crustless'],
+    heroImage: '/photos/mini-quiches-finished.webp',
+    heroAlt: 'A golden broccoli quiche in a blue ramekin topped with four red tomato petals',
+    photos: [
+      {
+        src: '/photos/mini-quiches-vegetables.webp',
+        alt: 'Finely chopped broccoli and diced onion cooking in a skillet',
+        caption: 'Cook the vegetables until the bottom of the pan looks dry.',
+      },
+      {
+        src: '/photos/mini-quiches-cheddar.webp',
+        alt: 'Ramekins lined with shredded cheddar beside a bowl of whisked eggs and milk',
+        caption: 'Two tablespoons of cheddar go into each buttered ramekin first.',
+      },
+      {
+        src: '/photos/mini-quiches-oven.webp',
+        alt: 'Six blue and white ramekins on a baking sheet in the oven',
+        caption: 'One baking sheet makes it easy to turn all six at once.',
+      },
+    ],
+    catImage: '/cats/mini-quiches.webp',
+    catAlt: 'A paper collage of a tuxedo cat peering over a quiche',
+    ingredients: [
+      { amount: 1.5, approximate: true, unit: 'cup', pluralUnit: 'cups', item: 'finely diced onion' },
+      { amount: 1, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'butter, plus more for the ramekins' },
+      { item: 'A dash of olive oil' },
+      { item: 'Kosher salt, for the onions and eggs' },
+      { amount: 2, unit: 'cup', pluralUnit: 'cups', item: 'very finely shredded broccoli crowns, thick stems discarded' },
+      { amount: 6, item: 'eggs' },
+      { amount: 2, unit: 'cup', pluralUnit: 'cups', item: 'milk' },
+      { item: 'Black pepper, to taste' },
+      { amount: 18, approximate: true, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'shredded sharp cheddar, divided' },
+      { item: 'Small tomatoes, for garnish' },
+    ],
+    steps: [
+      { title: 'Butter the ramekins', text: 'Preheat the convection oven to 350°F. Butter the bottom and sides of each ramekin and set them on a baking sheet.' },
+      { title: 'Soften the vegetables', text: 'Melt the butter with a dash of olive oil in a skillet over medium heat. Add the onion and a pinch of kosher salt. Cook until soft. Stir in the broccoli and cook until tender and the liquid has evaporated.' },
+      { title: 'Whisk the custard', text: 'Whisk the eggs and milk with another pinch of kosher salt and some black pepper.' },
+      { title: 'Layer the filling', text: 'Put 2 tablespoons of cheddar in the bottom of each ramekin. Divide the vegetables evenly among them, leaving any liquid behind. Pour the custard evenly over the vegetables and top each with about 1 tablespoon of cheddar.' },
+      { title: 'Bake and rotate', text: 'Bake for 20 minutes, rotate the baking sheet, and bake for 5 more minutes. Check the centers with a skewer. If you see runny egg, keep baking until the centers are set and any juices run clear.' },
+      { title: 'Add the tomato flowers', text: 'Let the quiches rest for 5 minutes. Cut the tomatoes into little flower shapes and set one flower on each quiche just before serving.' },
+    ],
+    familyNote: { title: 'Dad’s December batch', text: 'I upped the milk to two cups this time. Six eggs, six ramekins, and a little tomato flower on each one.' },
+  },
 ];
 
 export const dadsFrenchToast = recipes[0];
@@ -5011,3 +5182,11 @@ export const mediterraneanLegOfLambStew = recipes.find(
 )!;
 
 export const lambRagu = recipes.find((recipe) => recipe.slug === 'lamb-ragu')!;
+
+export const hotPotAtHome = recipes.find(
+  (recipe) => recipe.slug === 'hot-pot-at-home',
+)!;
+
+export const miniBroccoliCheddarQuiches = recipes.find(
+  (recipe) => recipe.slug === 'mini-broccoli-cheddar-quiches',
+)!;
