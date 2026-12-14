@@ -5076,6 +5076,79 @@ export const recipes: Recipe[] = [
     ],
     familyNote: { title: 'Dad’s December batch', text: 'I upped the milk to two cups this time. Six eggs, six ramekins, and a little tomato flower on each one.' },
   },
+  {
+    slug: 'winter-chili',
+    title: 'Winter Chili over Roasted Sweet Potatoes',
+    description: 'A rich, mild sausage chili with black beans, red kidney beans and chickpeas, spooned over sweet potatoes roasted until tender.',
+    author: 'Dad',
+    yield: 'About 8–10 servings',
+    yieldRange: [8, 10],
+    yieldUnit: 'serving',
+    yieldPluralUnit: 'servings',
+    added: 'December 14, 2026',
+    updated: 'December 14, 2026',
+    section: 'Dinner',
+    meals: ['Dinner'],
+    commonIngredients: ['Sweet potatoes', 'Sausage', 'Onion', 'Black beans', 'Kidney beans', 'Chickpeas', 'Garbanzo beans', 'Tomatoes', 'Cheese', 'Green beans'],
+    badges: ['Dad’s recipe', 'Mild'],
+    heroImage: '/photos/winter-chili-finished.webp',
+    heroAlt: 'Sausage and bean chili spooned over golden sweet potato wedges with green beans on the side',
+    photos: [
+      {
+        src: '/photos/winter-chili-potatoes.webp',
+        alt: 'Two trays of quartered sweet potatoes roasting in the oven',
+        caption: 'Five pounds of sweet potatoes took two trays.',
+      },
+      {
+        src: '/photos/winter-chili-sausage.webp',
+        alt: 'Crumbled sausage cooking with diced onion in a deep pot',
+        caption: 'We started with nine patties and broke them up with a spatula.',
+      },
+      {
+        src: '/photos/winter-chili-spices.webp',
+        alt: 'Worcestershire sauce, oregano, smoked paprika, seasoned pepper and dark chili powder',
+        caption: 'Two tablespoons each of oregano, smoked paprika and chili powder.',
+      },
+      {
+        src: '/photos/winter-chili-pot.webp',
+        alt: 'A wooden spoon resting in a pot of thick chili with whole beans and chickpeas',
+        caption: 'Once the beans go in, go easy with the spoon.',
+      },
+    ],
+    catImage: '/cats/winter-chili.webp',
+    catAlt: 'A curled-up blue cat beside a sweet potato wedge in a winter block print',
+    ingredients: [
+      { amount: 5, unit: 'pound', pluralUnit: 'pounds', item: 'of sweet potatoes, peeled and quartered lengthwise' },
+      { item: 'A little olive oil for the potatoes and the onion' },
+      { item: 'Kosher salt for the potatoes' },
+      { amount: 1.5, unit: 'medium onion', pluralUnit: 'medium onions', item: 'diced' },
+      { amount: 1, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'butter' },
+      { amount: 1.5, unit: 'pound', pluralUnit: 'pounds', item: 'of unseasoned sausage', approximate: true },
+      { amount: 1, unit: 'can', pluralUnit: 'cans', item: 'black beans, drained and rinsed' },
+      { amount: 1, unit: 'can', pluralUnit: 'cans', item: 'light red kidney beans, drained and rinsed' },
+      { amount: 2, unit: 'can', pluralUnit: 'cans', item: 'chickpeas (garbanzo beans), drained and rinsed' },
+      { amount: 1, unit: 'can', pluralUnit: 'cans', item: 'diced tomatoes with their juice' },
+      { amount: 2, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'dried oregano' },
+      { amount: 2, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'dark red chili powder' },
+      { amount: 2, unit: 'tablespoon', pluralUnit: 'tablespoons', item: 'smoked paprika' },
+      { amount: 2, unit: 'teaspoon', pluralUnit: 'teaspoons', item: 'Lea & Perrins Worcestershire sauce', approximate: true },
+      { amount: 1, unit: 'teaspoon', pluralUnit: 'teaspoons', item: 'Penzeys California Seasoned Pepper' },
+      { item: 'A little shredded cheese for the top' },
+      { item: 'Green beans to serve alongside' },
+    ],
+    steps: [
+      { title: 'Start the sweet potatoes', text: 'Preheat the convection oven to 400°F. Toss the sweet potatoes lightly with olive oil and a little kosher salt. Spread them out on baking sheets. Roast for 20 minutes, turn the wedges and roast for about 20 minutes more, until tender all the way through.' },
+      { title: 'Soften the onion', text: 'As soon as the potatoes go in, melt the butter with a little olive oil in a 6-quart pot over medium heat. Add the diced onion and cook until soft.' },
+      { title: 'Brown the sausage', text: 'Add the sausage and break it up with a spatula. Cook until lightly browned on all sides and cooked through. Leave the little bit of rendered fat in the pot.' },
+      { title: 'Keep the beans whole', text: 'Add the rinsed beans and chickpeas, the tomatoes and their juice, the oregano, chili powder, smoked paprika, Worcestershire sauce and seasoned pepper. Stir gently to distribute the seasonings without mashing the beans.' },
+      { title: 'Finish together', text: 'Turn the heat down very low and let the chili barely simmer for about 20 minutes, just long enough to heat the beans through. The potatoes should be ready about the same time.' },
+      { title: 'Serve', text: 'Spoon the chili over the sweet potato wedges, sprinkle with a little shredded cheese and serve with green beans on the side.' },
+    ],
+    familyNote: {
+      title: 'Dad’s winter chili',
+      text: 'We used nine sausage patties, about a pound and a half in all. With all that chili powder and smoked paprika, the chili was warm and rich and not at all spicy.',
+    },
+  },
 ];
 
 export const dadsFrenchToast = recipes[0];
@@ -5190,3 +5263,5 @@ export const hotPotAtHome = recipes.find(
 export const miniBroccoliCheddarQuiches = recipes.find(
   (recipe) => recipe.slug === 'mini-broccoli-cheddar-quiches',
 )!;
+
+export const winterChili = recipes.find((recipe) => recipe.slug === 'winter-chili')!;
